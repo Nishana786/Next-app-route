@@ -13,7 +13,6 @@ import ContactPage from './pages/ContactPage';
 
 const App = () => {
   return (
-    // FIX: Swapped CartProvider and HashRouter to resolve context provider issue.
     <HashRouter>
       <CartProvider>
         <div className="flex flex-col min-h-screen">

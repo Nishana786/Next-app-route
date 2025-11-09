@@ -3,7 +3,8 @@ import { GoogleGenAI, Chat } from "@google/genai";
 import { Message } from "../types";
 import { PRODUCTS } from "../constants";
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY });
+
 
 let chat: Chat | null = null;
 
